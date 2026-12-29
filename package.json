@@ -1,0 +1,16 @@
+{
+  "name": "ctrl-dernegi",
+  "version": "1.0.0",
+  "description": "kullanıcıadınınyanında#CTRLolanlarderneği — 300 görevli JSON tabanlı topluluk ve mizah sitesi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "optionalDependencies": {
+    "@vercel/blob": "^2.8.0"
+  }
+}

@@ -1,0 +1,2778 @@
+{
+  "categories": [
+    {
+      "id": "yonetim",
+      "name": "Başkanlık & Yüksek Divan",
+      "emoji": "👑",
+      "color": "#9B1C31"
+    },
+    {
+      "id": "mutfak",
+      "name": "Çay Ocağı & İkram",
+      "emoji": "☕",
+      "color": "#8C5A2B"
+    },
+    {
+      "id": "temizlik",
+      "name": "Temizlik & Hijyen",
+      "emoji": "🧹",
+      "color": "#2E6F65"
+    },
+    {
+      "id": "ctrl",
+      "name": "#CTRL & Klavye Operasyon",
+      "emoji": "⌨️",
+      "color": "#1D4E89"
+    },
+    {
+      "id": "twitter",
+      "name": "X İstihbarat & Timeline",
+      "emoji": "🛰️",
+      "color": "#1B2A4A"
+    },
+    {
+      "id": "guvenlik",
+      "name": "Güvenlik, Kapı & Protokol",
+      "emoji": "🛡️",
+      "color": "#4A3F6B"
+    },
+    {
+      "id": "mali",
+      "name": "Mali İşler & Aidat",
+      "emoji": "💰",
+      "color": "#6E6528"
+    },
+    {
+      "id": "hukuk",
+      "name": "Tüzük, Kaşe & Evrak",
+      "emoji": "📜",
+      "color": "#6B2D3E"
+    },
+    {
+      "id": "gece",
+      "name": "Gece Vardiyası & Uykusuzluk",
+      "emoji": "🌙",
+      "color": "#253352"
+    },
+    {
+      "id": "iletisim",
+      "name": "İletişim, Kulis & Kriz",
+      "emoji": "📢",
+      "color": "#A34828"
+    },
+    {
+      "id": "kultur",
+      "name": "Kültür, Mizah & Etkinlik",
+      "emoji": "🎭",
+      "color": "#2A6B4A"
+    },
+    {
+      "id": "absurt",
+      "name": "Hayali & Absürt Birimler",
+      "emoji": "🌀",
+      "color": "#5B3B78"
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "code": "#001",
+      "category": "yonetim",
+      "title": "Dernek Başkanı",
+      "description": "Derneğin tek mutlak lideri, kaşenin sahibi ve son sözü söyleyen makam.",
+      "tier": "Kurucu",
+      "protected": true
+    },
+    {
+      "id": 2,
+      "code": "#002",
+      "category": "yonetim",
+      "title": "Başkan Vekili",
+      "description": "Başkan çay almaya gidince 4 dakikalığına iktidarı devralır.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 3,
+      "code": "#003",
+      "category": "yonetim",
+      "title": "Genel Sekreter",
+      "description": "Gündemi yazar, kimse okumasa da toplantı tutanağını arşivler.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 4,
+      "code": "#004",
+      "category": "yonetim",
+      "title": "Başkan Başdanışmanı",
+      "description": "Her fikre 'aslında mantıklı ama bi düşünelim' diyerek süreci uzatır.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 5,
+      "code": "#005",
+      "category": "yonetim",
+      "title": "Onursal Başkan",
+      "description": "İşi gücü bırakıp sadece önemli günlerde kurdele kesmeye gelir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 6,
+      "code": "#006",
+      "category": "yonetim",
+      "title": "Yüksek Divan Sözcüsü",
+      "description": "Cümlesine 'değerli hazirun' diyerek başlamadan konuşamaz.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 7,
+      "code": "#007",
+      "category": "yonetim",
+      "title": "Kurul Başkan Yardımcısı",
+      "description": "Başkan yardımcısının olmadığı anların stratejik yedeğidir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 8,
+      "code": "#008",
+      "category": "yonetim",
+      "title": "Dernek Teşkilat Başkanı",
+      "description": "WhatsApp grubu kurup 3 gün sonra sessize alınmasını yönetir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 9,
+      "code": "#009",
+      "category": "yonetim",
+      "title": "Strateji Geliştirme Direktörü",
+      "description": "Boş beyaz tahtaya ok çizip 'sinerji' yazmakla görevlidir.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 10,
+      "code": "#010",
+      "category": "yonetim",
+      "title": "İç Denetim Başkanı",
+      "description": "Koltukların gerçekten hak edenlerce tutulup tutulmadığını gözler.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 11,
+      "code": "#011",
+      "category": "yonetim",
+      "title": "Disiplin Kurulu Başkanı",
+      "description": "Küçük harfle mesaj atana sarı kart çıkarma yetkisine sahiptir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 12,
+      "code": "#012",
+      "category": "yonetim",
+      "title": "Disiplin Kurulu Raportörü",
+      "description": "Gülümsemeden 'tutanak tutulmuştur' yazma uzmanıdır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 13,
+      "code": "#013",
+      "category": "yonetim",
+      "title": "Şube Açma Komiseri",
+      "description": "Henüz var olmayan ilçelere tabela siparişi vermekten sorumludur.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 14,
+      "code": "#014",
+      "category": "yonetim",
+      "title": "Temsil ve İltifat Sorumlusu",
+      "description": "Yeni gelen üyeyi 'hoş geldin üstadım' diye onurlandırır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 15,
+      "code": "#015",
+      "category": "yonetim",
+      "title": "Protokol Sırası Mühendisi",
+      "description": "Fotoğrafta kimin ortada duracağını santimetre hesabıyla çözer.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 16,
+      "code": "#016",
+      "category": "yonetim",
+      "title": "Toplantı Başlatma Amiri",
+      "description": "Herkes geldikten 18 dakika sonra 'arkadaşlar başlıyoruz' der.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 17,
+      "code": "#017",
+      "category": "yonetim",
+      "title": "Toplantı Bitirme Uzmanı",
+      "description": "Sohbet uzayınca boğazını temizleyip 'toparlayalım' hamlesi yapar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 18,
+      "code": "#018",
+      "category": "yonetim",
+      "title": "Koltuk Devir Teslim Memuru",
+      "description": "Boşalan her sandalyeye bakıp derin bir iç çekerek imza atar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 19,
+      "code": "#019",
+      "category": "yonetim",
+      "title": "Kurucu Ruh Koruyucusu",
+      "description": "'Biz bu derneği kurduğumuzda buralar dutluktu' cümlesinin sahibidir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 20,
+      "code": "#020",
+      "category": "yonetim",
+      "title": "Fahri Büyükelçi",
+      "description": "Yurtdışı tweetlerine Türkçe cevap verip derneği temsil eder.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 21,
+      "code": "#021",
+      "category": "yonetim",
+      "title": "Yönetim WhatsApp Moderatörü",
+      "description": "Günaydın mesajı atanları nezaketle uyaran görünmez kahraman.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 22,
+      "code": "#022",
+      "category": "yonetim",
+      "title": "Oylama Sayım Memuru",
+      "description": "İki kişinin el kaldırdığı oylamayı 'ezici çoğunluk' ilan eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 23,
+      "code": "#023",
+      "category": "yonetim",
+      "title": "Karar Defteri Muhafızı",
+      "description": "Çizgili defteri kilitli çekmecede koruyup anahtarı unutur.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 24,
+      "code": "#024",
+      "category": "yonetim",
+      "title": "Başkan Özel Kalemi",
+      "description": "'Başkan şu an müsait değil, akşam 9 gibi dm atın' mesajının ustası.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 25,
+      "code": "#025",
+      "category": "yonetim",
+      "title": "Ağır Abi Koordinatörü",
+      "description": "Tartışma çıkınca 'gençler ayıp oluyor' diyerek tansiyonu indirir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 26,
+      "code": "#026",
+      "category": "mutfak",
+      "title": "Baş Çaycı",
+      "description": "Ocağın tek hakimi; 'taze mi?' sorusuna göz devirme hakkı saklıdır.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 27,
+      "code": "#027",
+      "category": "mutfak",
+      "title": "Gece Çaycısı",
+      "description": "Sabah 04:00 demlemesinin mucidi, uykusuzluğun sıvı sponsorudur.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 28,
+      "code": "#028",
+      "category": "mutfak",
+      "title": "İnce Belli Bardak Eksperi",
+      "description": "Çayın rengine bakıp tavşankanı sertifikası verir.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 29,
+      "code": "#029",
+      "category": "mutfak",
+      "title": "Semaver Mühendisi",
+      "description": "Odun közü ısısını termodinamik hissiyatla ayarlar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 30,
+      "code": "#030",
+      "category": "mutfak",
+      "title": "Küp Şeker İkmal Sorumlusu",
+      "description": "'Ben şekersiz içiyorum' diyenleri gizlice not eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 31,
+      "code": "#031",
+      "category": "mutfak",
+      "title": "Oralet Ar-Ge Direktörü",
+      "description": "Kivi, portakal ve kuşburnu arasında uluslararası denge kurar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 32,
+      "code": "#032",
+      "category": "mutfak",
+      "title": "Türk Kahvesi Köpük Mimarı",
+      "description": "Köpüksüz kahve verenin dernek kimliğini askıya alır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 33,
+      "code": "#033",
+      "category": "mutfak",
+      "title": "Orta Şekerli Uzmanı",
+      "description": "Sade ile şekerli arasında diplomatik arabuluculuk yapar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 34,
+      "code": "#034",
+      "category": "mutfak",
+      "title": "Dem Çekme Kronometre Şefi",
+      "description": "17. dakikadan önce çay doldurmaya kalkana müdahale eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 35,
+      "code": "#035",
+      "category": "mutfak",
+      "title": "Çay Tabağı Tıkırtı Analisti",
+      "description": "Karıştırma sesinden kişinin ruh halini tespit eder.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 36,
+      "code": "#036",
+      "category": "mutfak",
+      "title": "Simit Sıcaklık Denetçisi",
+      "description": "Susam dökülme oranına göre fırın performans karnesi hazırlar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 37,
+      "code": "#037",
+      "category": "mutfak",
+      "title": "Poğaça Paylaştırma Hakemi",
+      "description": "Peynirli diye açılıp boş çıkan poğaçanın krizini yönetir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 38,
+      "code": "#038",
+      "category": "mutfak",
+      "title": "Bisküvi Bandırma Taktisyeni",
+      "description": "Petibörün çaya düşüp erimesini önleyen strateji geliştirir.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 39,
+      "code": "#039",
+      "category": "mutfak",
+      "title": "Su Sebili Damacana Kaptanı",
+      "description": "Boşalan damacanayı değiştirip herkesten alkış bekler.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 40,
+      "code": "#040",
+      "category": "mutfak",
+      "title": "Kettle Kireç Sökme Uzmanı",
+      "description": "Kaynayan suyun sesinden elektrik faturasını tahmin eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 41,
+      "code": "#041",
+      "category": "mutfak",
+      "title": "Bitki Çayı Terapisti",
+      "description": "Gergin timeline sonrası ıhlamur reçetesi yazar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 42,
+      "code": "#042",
+      "category": "mutfak",
+      "title": "Tost Makinesi Bastırma Gücü Şefi",
+      "description": "Sucuk-kaşar basıncını doğru tonda uygular.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 43,
+      "code": "#043",
+      "category": "mutfak",
+      "title": "Bulaşık Dağı Yönetmeni",
+      "description": "Lavaboda 'ıslansın diye bıraktım' diyenleri takip eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 44,
+      "code": "#044",
+      "category": "mutfak",
+      "title": "Süt Tozu Kaçakçılık Müfettişi",
+      "description": "Ofis mutfağından eksilen nescafe kaşıklarının peşindedir.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 45,
+      "code": "#045",
+      "category": "mutfak",
+      "title": "Kuruyemiş Kase Dengeleyicisi",
+      "description": "Antep fıstığı bittikten sonra kalan leblebiyi savunur.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 46,
+      "code": "#046",
+      "category": "mutfak",
+      "title": "Acil Limonata Birimi",
+      "description": "Hararetli tartışmalarda ferahlık desteği ulaştırır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 47,
+      "code": "#047",
+      "category": "mutfak",
+      "title": "Kahvaltı Masası Kurmay Başkanı",
+      "description": "Zeytin-peynir simetrisini bozana sert bakış atar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 48,
+      "code": "#048",
+      "category": "mutfak",
+      "title": "Böreği Üçgen Kesme Uzmanı",
+      "description": "Adaletli porsiyon için cetvelsiz açı ölçer.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 49,
+      "code": "#049",
+      "category": "mutfak",
+      "title": "Çay Fişi / Çetelesi Katibi",
+      "description": "Kim kaç çay içti, kim ödemeden kalktı tek tek yazar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 50,
+      "code": "#050",
+      "category": "mutfak",
+      "title": "Dışarıdan Sipariş Koordinatörü",
+      "description": "'Fark etmez ne söylerseniz yiyeyim' diyenlerden karar koparır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 51,
+      "code": "#051",
+      "category": "temizlik",
+      "title": "Baş Temizlik Görevlisi",
+      "description": "Derneğin parlamasından sorumlu; ıslak zemin tabelasının sahibidir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 52,
+      "code": "#052",
+      "category": "temizlik",
+      "title": "Paspas Strateji Uzmanı",
+      "description": "S-çizerek silme tekniğiyle sıfır ayak izi hedefler.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 53,
+      "code": "#053",
+      "category": "temizlik",
+      "title": "Klavye Arası Kırıntı Avcısı",
+      "description": "Tuşların altından çıkan ekmek kırıntılarını arkeolojiyle çıkarır.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 54,
+      "code": "#054",
+      "category": "temizlik",
+      "title": "Masa Tozu Denetçisi",
+      "description": "İşaret parmağını rafın üstüne sürüp sessizce kafasını sallar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 55,
+      "code": "#055",
+      "category": "temizlik",
+      "title": "Çöp Poşeti Bağlama Şampiyonu",
+      "description": "Tek düğümde sızdırmazlık garantisi veren efsanedir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 56,
+      "code": "#056",
+      "category": "temizlik",
+      "title": "Cam Silme Sihirbazı",
+      "description": "Güneşe karşı sıfır iz kalana kadar gazete kağıdı kullanır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 57,
+      "code": "#057",
+      "category": "temizlik",
+      "title": "Kolonya İkram ve Hijyen Şefi",
+      "description": "80 derece limon kolonyasını cömertçe boca eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 58,
+      "code": "#058",
+      "category": "temizlik",
+      "title": "Havalandırma & Pencere Amiri",
+      "description": "Her 40 dakikada 'içerisi havasız kaldı' deyip camı açar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 59,
+      "code": "#059",
+      "category": "temizlik",
+      "title": "Kablo Karmaşası Çözücü",
+      "description": "Masanın altındaki spagetti kabloları cırt kelepçeyle evcilleştirir.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 60,
+      "code": "#060",
+      "category": "temizlik",
+      "title": "Lavabo Sabun Tamamlama Memuru",
+      "description": "Biten sıvı sabuna su ekleyip ömrünü 3 hafta uzatır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 61,
+      "code": "#061",
+      "category": "temizlik",
+      "title": "Ayakkabı Paspası Hizalayıcısı",
+      "description": "Kapı önündeki halının 2 derecelik kaymasını düzeltir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 62,
+      "code": "#062",
+      "category": "temizlik",
+      "title": "Koltuk Minderi Kabartma Uzmanı",
+      "description": "Oturulmuş izini tek tokatta yok etme yeteneğine sahiptir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 63,
+      "code": "#063",
+      "category": "temizlik",
+      "title": "Süpürge Gürültü Koordinatörü",
+      "description": "Tam önemli toplantıda elektrik süpürgesini çalıştırır.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 64,
+      "code": "#064",
+      "category": "temizlik",
+      "title": "Bardak İzi Silici",
+      "description": "Ahşap sehpada halka izi bırakanları vicdan azabına sürükler.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 65,
+      "code": "#065",
+      "category": "temizlik",
+      "title": "Buzdolabı Eski Yemek Müfettişi",
+      "description": "3 aylık yoğurt kabındaki bilinmeyen yaşam formlarını tahliye eder.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 66,
+      "code": "#066",
+      "category": "temizlik",
+      "title": "Oda Spreyi Seçim Direktörü",
+      "description": "Lavanta ile okyanus ferahlığı arasında son kararı verir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 67,
+      "code": "#067",
+      "category": "temizlik",
+      "title": "Ekran Bezi Koruyucusu",
+      "description": "Mikrofiber bezi asla kaybetmez ve başkasına ödünç vermez.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 68,
+      "code": "#068",
+      "category": "temizlik",
+      "title": "Geri Dönüşüm Ayırıcı",
+      "description": "Kağıt, plastik ve duygusal enkazları ayrı kutulara atar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 69,
+      "code": "#069",
+      "category": "temizlik",
+      "title": "Çay Lekesi Çıkarıcı",
+      "description": "Koltuktaki inatçı izleri sihirli karışımlarla yok eder.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 70,
+      "code": "#070",
+      "category": "temizlik",
+      "title": "Halı Püskülü Tarama Memuru",
+      "description": "Kovulma korkusu olmadan püskülleri milimetrik tarar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 71,
+      "code": "#071",
+      "category": "temizlik",
+      "title": "Klima Filtresi Hatırlatıcısı",
+      "description": "Her yaz 'bu klima temizlenmedi' diyerek öksürür.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 72,
+      "code": "#072",
+      "category": "temizlik",
+      "title": "Büyük Bahar Temizliği Generali",
+      "description": "Yılda bir kez tüm çekmeceleri yere döken korkusuz lider.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 73,
+      "code": "#073",
+      "category": "temizlik",
+      "title": "Asansör Aynası Parlatıcısı",
+      "description": "Herkesin selfie çektiği aynayı pırıl pırıl tutar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 74,
+      "code": "#074",
+      "category": "temizlik",
+      "title": "Klima Kumandası Temizleyici",
+      "description": "Streç filme sarılmış kumandanın kılıfını tazeler.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 75,
+      "code": "#075",
+      "category": "temizlik",
+      "title": "Son Çıkan Işık Kapatıcısı",
+      "description": "Tüm odaları kontrol edip 'kesin unutmuşlardır' diye geri döner.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 76,
+      "code": "#076",
+      "category": "ctrl",
+      "title": "#CTRL Tuşu Baş Koruyucusu",
+      "description": "Klavyedeki sol alt köşenin onurunu ve yay direncini korur.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 77,
+      "code": "#077",
+      "category": "ctrl",
+      "title": "Ctrl+C İcra Müdürü",
+      "description": "Alınan tüm parlak fikirlerin lisanssız kopyalanmasını yönetir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 78,
+      "code": "#078",
+      "category": "ctrl",
+      "title": "Ctrl+V Koordinatörü",
+      "description": "Kopyalanan metnin doğru sekmeye yapıştırılmasını denetler.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 79,
+      "code": "#079",
+      "category": "ctrl",
+      "title": "Ctrl+Z Pişmanlık Şefi",
+      "description": "Yanlış gönderilen mesajları geriye almak için zamanı bükemez ama dener.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 80,
+      "code": "#080",
+      "category": "ctrl",
+      "title": "Ctrl+Shift+T Kurtarma Timi",
+      "description": "Yanlışlıkla kapatılan 47 tarayıcı sekmesini diriltir.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 81,
+      "code": "#081",
+      "category": "ctrl",
+      "title": "Ctrl+F Dedektifi",
+      "description": "50 sayfalık metinde 'çay' kelimesini 0.2 saniyede bulur.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 82,
+      "code": "#082",
+      "category": "ctrl",
+      "title": "Ctrl+S Paranoya Uzmanı",
+      "description": "Tek harf yazdıktan sonra 6 kez üst üste kaydetme alışkanlığı vardır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 83,
+      "code": "#083",
+      "category": "ctrl",
+      "title": "Ctrl+A Evrensel Seçici",
+      "description": "Her şeyi tek hamlede maviye boyayıp ne yapacağını düşünür.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 84,
+      "code": "#084",
+      "category": "ctrl",
+      "title": "Ctrl+X Cerrahi Müdahale Uzmanı",
+      "description": "Fazla cümleleri iz bırakmadan kesip panoda bekletir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 85,
+      "code": "#085",
+      "category": "ctrl",
+      "title": "Ctrl+Alt+Del Acil Durum Amiri",
+      "description": "Sistem donduğunda soğukkanlılıkla Görev Yöneticisi çağırır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 86,
+      "code": "#086",
+      "category": "ctrl",
+      "title": "Ctrl+Shift+V Temiz Yapıştırıcı",
+      "description": "Başka siteden gelen dev fontlu yazıyı düz metne terbiye eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 87,
+      "code": "#087",
+      "category": "ctrl",
+      "title": "Ctrl+B Kalın Yazı Savunucusu",
+      "description": "Her önemli kelimenin mutlaka **vurgulanması** gerektiğine inanır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 88,
+      "code": "#088",
+      "category": "ctrl",
+      "title": "Ctrl+Y İleri Sarma Temsilcisi",
+      "description": "Ctrl+Z yaptıktan sonra 'yok ya eski hali iyiydi' diyenlerdendir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 89,
+      "code": "#089",
+      "category": "ctrl",
+      "title": "Ctrl+P Yazıcı İkna Uzmanı",
+      "description": "Kağıt sıkışan yazıcıyı tatlı dille çalıştırmaya çalışır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 90,
+      "code": "#090",
+      "category": "ctrl",
+      "title": "Ctrl+T Yeni Sekme Koleksiyoneri",
+      "description": "Açtığı 182 sekmeden 179'unu asla geri okumaz.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 91,
+      "code": "#091",
+      "category": "ctrl",
+      "title": "Ctrl+W Hızlı Kapatma Ustası",
+      "description": "Biri odaya girince 0.08 saniyede ekranı temizler.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 92,
+      "code": "#092",
+      "category": "ctrl",
+      "title": "Sağ CTRL Hakları Savunucusu",
+      "description": "Kimsenin basmadığı sağ Ctrl tuşunun sendika temsilcisidir.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 93,
+      "code": "#093",
+      "category": "ctrl",
+      "title": "Mekanik Klavye Ses Mühendisi",
+      "description": "Blue switch sesiyle komşu odayı uyanık tutar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 94,
+      "code": "#094",
+      "category": "ctrl",
+      "title": "Caps Lock İhbar Hattı",
+      "description": "Sürekli büyük harf yazanları nazikçe uyaran ekiptendir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 95,
+      "code": "#095",
+      "category": "ctrl",
+      "title": "Esc Tuşu Stratejik Çıkış Şefi",
+      "description": "İstenmeyen modallardan ve sorumluluklardan anında kaçar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 96,
+      "code": "#096",
+      "category": "ctrl",
+      "title": "Alt+Tab Refleks Antrenörü",
+      "description": "Patron yaklaşırken refleks süresini milisaniyelere indirir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 97,
+      "code": "#097",
+      "category": "ctrl",
+      "title": "Backspace Tereddüt Analisti",
+      "description": "Silinen paragrafların altında yatan duyguları raporlar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 98,
+      "code": "#098",
+      "category": "ctrl",
+      "title": "Pano Geçmişi Arşivcisi",
+      "description": "Win+V ile 2 gün önceki şifre dışı metinleri hatırlar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 99,
+      "code": "#099",
+      "category": "ctrl",
+      "title": "Enter Tuşu Vuruş Kalitesi Şefi",
+      "description": "Son cümlenin ardından Enter'a tatmin edici sertlikte basar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 100,
+      "code": "#100",
+      "category": "ctrl",
+      "title": "Kısayol Müfredat Başkanı",
+      "description": "Mouse kullanan üyeleri sabırla klavye kısayollarına alıştırır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 101,
+      "code": "#101",
+      "category": "twitter",
+      "title": "Timeline Devriye Memuru",
+      "description": "Akışın düzenini korumak için her 9 dakikada F5 yapar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 102,
+      "code": "#102",
+      "category": "twitter",
+      "title": "X Algoritma Falcısı",
+      "description": "Bir tweet neden 12 izlendi neden 2 milyon oldu kimse bilmez ama o tahmin eder.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 103,
+      "code": "#103",
+      "category": "twitter",
+      "title": "Alıntı (Quote) Şahini",
+      "description": "Tartışmalı tweetlere tek cümlelik ölümcül alıntı bırakır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 104,
+      "code": "#104",
+      "category": "twitter",
+      "title": "Ratio Hesaplama Uzmanı",
+      "description": "Beğeni ve yanıt oranını saniyelik takip edip nakavt ilan eder.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 105,
+      "code": "#105",
+      "category": "twitter",
+      "title": "Flood Başyazarı",
+      "description": "3 cümlelik konuyu '1/18' diye epik seriye dönüştürür.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 106,
+      "code": "#106",
+      "category": "twitter",
+      "title": "Ekran Görüntüsü (SS) Arşivcisi",
+      "description": "Silinen tweetlerin 0.4 saniyede alınmış kristal SS'lerine sahiptir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 107,
+      "code": "#107",
+      "category": "twitter",
+      "title": "Takipçi İstatistik Uzmanı",
+      "description": "Gece 3'te kimin takipten çıktığını hisseden sezgisel güçtür.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 108,
+      "code": "#108",
+      "category": "twitter",
+      "title": "RT & Fav Dengesi Şefi",
+      "description": "RT atmadan beğeni bırakıp geçenleri kınar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 109,
+      "code": "#109",
+      "category": "twitter",
+      "title": "Etkileşim Kurtarma Ekibi",
+      "description": "2 beğeniyle öksüz kalan kaliteli tweetlere ilk can suyunu verir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 110,
+      "code": "#110",
+      "category": "twitter",
+      "title": "Trend Topic (TT) Tahmincisi",
+      "description": "Sabah 8'de akşam neyin gündem olacağını öngörür.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 111,
+      "code": "#111",
+      "category": "twitter",
+      "title": "Yorumlarda Haklı Çıkanlar Şefi",
+      "description": "Argümanı sağlam kurup 'okumadım ama haksızsın' cevabına direnir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 112,
+      "code": "#112",
+      "category": "twitter",
+      "title": "Mavi Tik Gözlemcisi",
+      "description": "Mavi tikin kime ne kattığını sosyolojik olarak inceler.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 113,
+      "code": "#113",
+      "category": "twitter",
+      "title": "Space Odası Dinleyicisi",
+      "description": "Saatlerce konuşulan odaya girip el kaldırmadan uykuya dalar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 114,
+      "code": "#114",
+      "category": "twitter",
+      "title": "Space Mikrofon Açık Unutanı",
+      "description": "Tam sessizlikte cips paketini hışırdatan meşhur üyedir.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 115,
+      "code": "#115",
+      "category": "twitter",
+      "title": "Bildirim Kutusu Temizleyicisi",
+      "description": "Kırmızı 99+ rozetini sıfırlamadan uyuyamaz.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 116,
+      "code": "#116",
+      "category": "twitter",
+      "title": "Engel Listesi Başkatibi",
+      "description": "'Sessize almak yetmez' diyen radikal blok savunucusudur.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 117,
+      "code": "#117",
+      "category": "twitter",
+      "title": "İroni Dedektörü",
+      "description": "Ciddi sanılan şakaları ve şaka sanılan ciddi tweetleri ayırır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 118,
+      "code": "#118",
+      "category": "twitter",
+      "title": "Sabit Tweet Küratörü",
+      "description": "2022 tarihli efsane tweeti hâlâ profil tepesinde yaşatır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 119,
+      "code": "#119",
+      "category": "twitter",
+      "title": "Profil Fotoğrafı Değişim Amiri",
+      "description": "Her hafta yeni PP koyup kimsenin fark etmesini bekler.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 120,
+      "code": "#120",
+      "category": "twitter",
+      "title": "Bio Edebiyatçısı",
+      "description": "160 karaktere 4 üniversite, 3 felsefe ve 1 espri sığdırır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 121,
+      "code": "#121",
+      "category": "twitter",
+      "title": "Eski Tweet Kazıcısı",
+      "description": "Arama çubuğundan 2016 yılında atılmış bombaları çıkarır.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 122,
+      "code": "#122",
+      "category": "twitter",
+      "title": "Bot Hesap Ayıklama Uzmanı",
+      "description": "Yeni takipçinin insan mı tost makinesi mi olduğunu hemen anlar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 123,
+      "code": "#123",
+      "category": "twitter",
+      "title": "DM İstekleri Kaşifi",
+      "description": "Gizli kutudaki tuhaf reklamları haftada bir cesaretle açar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 124,
+      "code": "#124",
+      "category": "twitter",
+      "title": "Topluluk Notu Yazarı",
+      "description": "Abartılı tweetlerin altına buz gibi soğukkanlı gerçekleri ekler.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 125,
+      "code": "#125",
+      "category": "twitter",
+      "title": "Yeni Özellik Şikayetçisi",
+      "description": "X ne güncellerse güncellesin 'eski Twitter güzeldi' der.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 126,
+      "code": "#126",
+      "category": "guvenlik",
+      "title": "Dernek Kapı Görevlisi",
+      "description": "'Kimliğiniz? Pardon kullanıcı adınız?' diye kibarca sorar.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 127,
+      "code": "#127",
+      "category": "guvenlik",
+      "title": "Gece Bekçisi",
+      "description": "Düdüğüyle değil, el feneri ve çay termosuyla huzur sağlar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 128,
+      "code": "#128",
+      "category": "guvenlik",
+      "title": "V.I.P. Kordon Tutucusu",
+      "description": "Kırmızı kadife şeridi açarken olağanüstü ciddiyet taşır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 129,
+      "code": "#129",
+      "category": "guvenlik",
+      "title": "Şemsiye Taşıma Uzmanı",
+      "description": "Yağmur yağmasa bile ihtimallere karşı büyük şemsiye hazırlar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 130,
+      "code": "#130",
+      "category": "guvenlik",
+      "title": "Kamera Odası Gözlemcisi",
+      "description": "6 ekrana bakıp sadece çay ocağını yakınlaştırır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 131,
+      "code": "#131",
+      "category": "guvenlik",
+      "title": "Kimlik Kartı Kontrolörü",
+      "description": "Mazbata göstermeyen üyeye tek kaş kaldırarak bakar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 132,
+      "code": "#132",
+      "category": "guvenlik",
+      "title": "X-Ray Cihazı Operatörü",
+      "description": "Çantada saklı çekirdek paketlerini anında tespit eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 133,
+      "code": "#133",
+      "category": "guvenlik",
+      "title": "Telsiz Kod Adı Yaratıcısı",
+      "description": "'Kartal 1'den Merkez'e, poğaça bitti' anonslarını yönetir.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 134,
+      "code": "#134",
+      "category": "guvenlik",
+      "title": "Misafir Defteri Bekçisi",
+      "description": "Gelen herkesin okunaksız imzasını kutsal emanet gibi saklar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 135,
+      "code": "#135",
+      "category": "guvenlik",
+      "title": "Asansör Düğme Koruyucusu",
+      "description": "Asansöre binenlere nezaketle 'kaç?' diye sorar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 136,
+      "code": "#136",
+      "category": "guvenlik",
+      "title": "Otopark Yönlendirme Amiri",
+      "description": "'Sağ kır, gel gel, topla!' komutlarını sanat haline getirir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 137,
+      "code": "#137",
+      "category": "guvenlik",
+      "title": "Şifreli Kapı Muhafızı",
+      "description": "Giriş şifresi olan '1234'ü kimseye söylememekle övünür.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 138,
+      "code": "#138",
+      "category": "guvenlik",
+      "title": "Sızma Testi Gönüllüsü",
+      "description": "Kapıyı kilitledikten sonra üç kez kolu aşağı çeker.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 139,
+      "code": "#139",
+      "category": "guvenlik",
+      "title": "Acil Çıkış Tabelası Kontrolcüsü",
+      "description": "Yeşil koşan adam figürünün her zaman aydınlık olduğunu doğrular.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 140,
+      "code": "#140",
+      "category": "guvenlik",
+      "title": "Yangın Tüpü Tarih Takipçisi",
+      "description": "Koridordaki kırmızı tüpe saygıyla selam verir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 141,
+      "code": "#141",
+      "category": "guvenlik",
+      "title": "Protokol Şoförü",
+      "description": "Siyah makam aracı hayaliyle temiz koltuk ayarlar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 142,
+      "code": "#142",
+      "category": "guvenlik",
+      "title": "Şapka ve Palto Emanetçisi",
+      "description": "Vestiyer fişlerini karıştırmama rekoru elindedir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 143,
+      "code": "#143",
+      "category": "guvenlik",
+      "title": "Sıra Düzeni Komiseri",
+      "description": "'Araya kaynak yapmayalım arkadaşlar' uyarısının efendisidir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 144,
+      "code": "#144",
+      "category": "guvenlik",
+      "title": "Kalabalık Dağıtma Diplomatı",
+      "description": "Bağırmadan sadece 'beyler kapı önünü boşaltalım' der.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 145,
+      "code": "#145",
+      "category": "guvenlik",
+      "title": "Trafik Konisi Stratejisti",
+      "description": "İki dubayla tüm mahalleyi park yasağına çevirebilir.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 146,
+      "code": "#146",
+      "category": "guvenlik",
+      "title": "Mühürlü Kapı Kontrolörü",
+      "description": "Kullanılmayan toplantı odasını her akşam kontrol eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 147,
+      "code": "#147",
+      "category": "guvenlik",
+      "title": "Giriş Zili Bakımcısı",
+      "description": "Zilin ding-dong melodisini klasik müzikle değiştirmek ister.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 148,
+      "code": "#148",
+      "category": "guvenlik",
+      "title": "Bariyer Kolu Gözcüsü",
+      "description": "Plaka tanımayan bariyere karşı kumandayla koşar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 149,
+      "code": "#149",
+      "category": "guvenlik",
+      "title": "Güvenlik Şerit Mimarı",
+      "description": "İnce sarı şeritle olay yerini dramatize etme ustasıdır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 150,
+      "code": "#150",
+      "category": "guvenlik",
+      "title": "Sivil Güvenlik Gönüllüsü",
+      "description": "Deri ceket, güneş gözlüğü ve sessiz duruşla ortamı korur.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 151,
+      "code": "#151",
+      "category": "mali",
+      "title": "Dernek Saymanı",
+      "description": "Kasadaki 37 lira 50 kuruşu ülke bütçesi ciddiyetiyle yönetir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 152,
+      "code": "#152",
+      "category": "mali",
+      "title": "Hayali Bütçe Direktörü",
+      "description": "Olmayan 10 milyon TL'yi 12 farklı kaleme kusursuz böler.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 153,
+      "code": "#153",
+      "category": "mali",
+      "title": "5 TL Aidat Takipçisi",
+      "description": "2023'ten kalan sembolik aidatı unutmaz, nazikçe hatırlatır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 154,
+      "code": "#154",
+      "category": "mali",
+      "title": "IBAN Paylaşım Uzmanı",
+      "description": "Sohbetin en uygun anında sıfır utançla IBAN yapıştırır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 155,
+      "code": "#155",
+      "category": "mali",
+      "title": "Bozuk Para Eksperi",
+      "description": "50 kuruş ile 1 lirayı karanlıkta kenarından tanır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 156,
+      "code": "#156",
+      "category": "mali",
+      "title": "Fiş Biriktirme Şampiyonu",
+      "description": "Cüzdanından 2021 tarihli silinmiş market fişi çıkar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 157,
+      "code": "#157",
+      "category": "mali",
+      "title": "Pazarlık Kurulu Başkanı",
+      "description": "Etiket fiyatını duyunca refleks olarak 'son olur ne?' der.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 158,
+      "code": "#158",
+      "category": "mali",
+      "title": "Ortak Hesap Bölüşüm Hakemi",
+      "description": "Kimin 2 çay kimin 1 su içtiğini kuruşuna kadar hesaplar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 159,
+      "code": "#159",
+      "category": "mali",
+      "title": "İndirim Kuponu Avcısı",
+      "description": "Asla alınmayacak üründe %40 indirim bulup mutlu olur.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 160,
+      "code": "#160",
+      "category": "mali",
+      "title": "Kasa Anahtarı Taşıyıcısı",
+      "description": "Demir kumbarayı sarsıp sesinden bakiyeyi söyler.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 161,
+      "code": "#161",
+      "category": "mali",
+      "title": "Sponsor Arama Büyükelçisi",
+      "description": "Mahalle fırınına gidip 'marka görünürlüğü' sunumu yapar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 162,
+      "code": "#162",
+      "category": "mali",
+      "title": "Fatura Karşılaştırma Analisti",
+      "description": "Elektrik faturasına bakıp 'kim açtı o klimayı' diye sorar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 163,
+      "code": "#163",
+      "category": "mali",
+      "title": "Kırtasiye Harcama Denetçisi",
+      "description": "Tükenmez kalemlerin nereye buharlaştığını araştırır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 164,
+      "code": "#164",
+      "category": "mali",
+      "title": "Excel Tablo Büyücüsü",
+      "description": "İki sayıyı toplayıp arkasına 5 renkli grafik ekler.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 165,
+      "code": "#165",
+      "category": "mali",
+      "title": "Veresiye Defteri Muhafızı",
+      "description": "'Yarın bırakırım abi' cümlelerini tarihe göre arşivler.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 166,
+      "code": "#166",
+      "category": "mali",
+      "title": "Bütçe Kesintisi Uzmanı",
+      "description": "Krizde ilk olarak çaydaki şeker yerine bisküviyi keser.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 167,
+      "code": "#167",
+      "category": "mali",
+      "title": "Vergi Levhası Çerçevecisi",
+      "description": "Duvarın en güneş görmeyen yerine hizalı çerçeve asar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 168,
+      "code": "#168",
+      "category": "mali",
+      "title": "Makbuz Kesme Kaligrafi Ustası",
+      "description": "Sayıları hem rakamla hem yazıyla sanat eseri gibi yazar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 169,
+      "code": "#169",
+      "category": "mali",
+      "title": "Kripto Hayalleri Departmanı",
+      "description": "Dernek bütçesini şaka amaçlı analiz edip 'almayın' der.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 170,
+      "code": "#170",
+      "category": "mali",
+      "title": "Enflasyon Sepeti Şefi",
+      "description": "Endeksi sadece simit, çay ve tost üzerinden takip eder.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 171,
+      "code": "#171",
+      "category": "mali",
+      "title": "Yılbaşı Çekilişi Muhasebecisi",
+      "description": "Kime ne çıktığını herkese adilce dağıtmakla yükümlüdür.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 172,
+      "code": "#172",
+      "category": "mali",
+      "title": "Dekont Onay Memuru",
+      "description": "'Gelmiş mi bi bak' mesajına 3 saniyede 'evet' yazar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 173,
+      "code": "#173",
+      "category": "mali",
+      "title": "Harcama İtiraz Kurulu",
+      "description": "Alınan süs bitkisine 'gerekli miydi?' diyerek şerh düşer.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 174,
+      "code": "#174",
+      "category": "mali",
+      "title": "Maliyet Optimize Edici",
+      "description": "Çay bardağını iki kez kullanmayı teklif edip reddedilmiştir.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 175,
+      "code": "#175",
+      "category": "mali",
+      "title": "Emeklilik Fonu Koordinatörü",
+      "description": "Dernekte 40 yıl görev yapanlara plaket bütçesi planlar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 176,
+      "code": "#176",
+      "category": "hukuk",
+      "title": "Tüzük Başyazarı",
+      "description": "3 cümlelik espriyi 48 maddelik hukuki şahesere çevirir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 177,
+      "code": "#177",
+      "category": "hukuk",
+      "title": "Mühür ve Kaşe Koruyucusu",
+      "description": "Kırmızı ıstampa kuruduğunda milli yas ilan eder.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 178,
+      "code": "#178",
+      "category": "hukuk",
+      "title": "Klasör Etiketleme Uzmanı",
+      "description": "Tüm dosyaları 'Çeşitli', 'Diğer', 'Önemli' diye ayırır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 179,
+      "code": "#179",
+      "category": "hukuk",
+      "title": "Fotokopi Stratejisti",
+      "description": "Arkalı önlü çekerken kağıdı ters koymama büyüsünü bilir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 180,
+      "code": "#180",
+      "category": "hukuk",
+      "title": "Zımba Sökme Cerrahı",
+      "description": "Tırnak kırmadan tel sökebilen nadir kahramandır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 181,
+      "code": "#181",
+      "category": "hukuk",
+      "title": "Ataç Stok Amiri",
+      "description": "Eğilmiş ataçları elinde düzeltip tekrar kullanıma sokar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 182,
+      "code": "#182",
+      "category": "hukuk",
+      "title": "Evrak Kayıt Defteri Şefi",
+      "description": "Gelen boş zarflara bile tarih-sayı numarası basar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 183,
+      "code": "#183",
+      "category": "hukuk",
+      "title": "Islak İmza Koleksiyoneri",
+      "description": "Dijital dünyaya inat mavi tükenmez kalemle imza toplar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 184,
+      "code": "#184",
+      "category": "hukuk",
+      "title": "Şerh Düşme Uzmanı",
+      "description": "Her kararın altına mutlaka 'bence böyle olmamalıydı' yazar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 185,
+      "code": "#185",
+      "category": "hukuk",
+      "title": "Toplantı Tutanağı Ressamı",
+      "description": "Kenar boşluklarına minik yıldızlar çizerek not tutar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 186,
+      "code": "#186",
+      "category": "hukuk",
+      "title": "Tarih Atma Disiplini Memuru",
+      "description": "Yıl başında hâlâ geçen seneyi yazanları düzeltir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 187,
+      "code": "#187",
+      "category": "hukuk",
+      "title": "Sürüm Kontrol Savunucusu",
+      "description": "'final_son_en_son_v3.pdf' karmaşasını durdurmaya çalışır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 188,
+      "code": "#188",
+      "category": "hukuk",
+      "title": "Sözleşme Küçük Yazı Okuyucusu",
+      "description": "En alttaki 6 punto cümleleri gözlük takmadan çözer.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 189,
+      "code": "#189",
+      "category": "hukuk",
+      "title": "İtiraz Dilekçesi Yazarı",
+      "description": "'Gereğinin yapılmasını arz ederim' cümlesiyle noktayı koyar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 190,
+      "code": "#190",
+      "category": "hukuk",
+      "title": "Zarf Yalayan Bürokrasi Emektarı",
+      "description": "Yapışkansız zarf kalmadığı halde nostaljiyle yaşar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 191,
+      "code": "#191",
+      "category": "hukuk",
+      "title": "Arşiv Odası Anahtarlıkçısı",
+      "description": "2020'den kalma dosyaların yerini gözü kapalı bulur.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 192,
+      "code": "#192",
+      "category": "hukuk",
+      "title": "Barkod Okutma Fanatiği",
+      "description": "Bip sesini duyduğunda yüzünde huzurlu bir tebessüm belirir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 193,
+      "code": "#193",
+      "category": "hukuk",
+      "title": "Form Doldurma Mentoru",
+      "description": "Tarih GG/AA/YYYY mı AA/GG/YYYY mı karmaşasını çözer.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 194,
+      "code": "#194",
+      "category": "hukuk",
+      "title": "Daktilo Sesi Nostaljicisi",
+      "description": "Klavye sesi yetmeyip ofiste hayali daktilo şeridi arar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 195,
+      "code": "#195",
+      "category": "hukuk",
+      "title": "Yönetmelik Revizyon Uzmanı",
+      "description": "Sırf virgül eklemek için tüzüğü baştan oylamaya sunar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 196,
+      "code": "#196",
+      "category": "hukuk",
+      "title": "Müdür Onayı Takipçisi",
+      "description": "'Bir üst makama sorayım' cümlesinin canlı karşılığıdır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 197,
+      "code": "#197",
+      "category": "hukuk",
+      "title": "Vekaletname Mimarı",
+      "description": "Toplantıya gelemeyenlerin adına 'evet' der.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 198,
+      "code": "#198",
+      "category": "hukuk",
+      "title": "Sıra Numarası Fişi Dağıtıcısı",
+      "description": "Kalabalık olmasa da 'numaranız 42' diyerek düzen kurar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 199,
+      "code": "#199",
+      "category": "hukuk",
+      "title": "Delgeç Konfetisi Toplayıcısı",
+      "description": "Delgeçten dökülen minik beyaz daireleri kutuya toplar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 200,
+      "code": "#200",
+      "category": "hukuk",
+      "title": "Aslı Gibidir Kaşecisi",
+      "description": "Fotokopiye bakıp bilgece başını sallayarak onay verir.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 201,
+      "code": "#201",
+      "category": "gece",
+      "title": "Gece 03:00 Nöbetçisi",
+      "description": "Herkes uyurken dernek binasını ve timeline'ı savunur.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 202,
+      "code": "#202",
+      "category": "gece",
+      "title": "Sabahlayanlar Kulübü Kaptanı",
+      "description": "Güneş doğmadan 'iyi geceler' demeyi prensip edinmiştir.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 203,
+      "code": "#203",
+      "category": "gece",
+      "title": "Gece Yarısı Felsefe Direktörü",
+      "description": "Saat 02:17'de anlamlı hayat sorgulamaları başlatır.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 204,
+      "code": "#204",
+      "category": "gece",
+      "title": "Kahve Termos Taşıyıcısı",
+      "description": "Göz kapakları kapanırken sıcak kurtuluş servisi yapar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 205,
+      "code": "#205",
+      "category": "gece",
+      "title": "Uyku Kaçırma Uzmanı",
+      "description": "'İzlesene şunu çok kısa' deyip 4 saatlik belgesel açar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 206,
+      "code": "#206",
+      "category": "gece",
+      "title": "Karanlık Mod Savunucusu",
+      "description": "Beyaz arka plan görenin gözlerini korumakla görevlidir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 207,
+      "code": "#207",
+      "category": "gece",
+      "title": "Mavi Işık Filtresi Doktoru",
+      "description": "Gece modunu açmayanlara tatlı-sert tavsiyeler verir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 208,
+      "code": "#208",
+      "category": "gece",
+      "title": "Horlama Ses Desibel Ölçeri",
+      "description": "Sabahlayan ekipten ilk sızanları tarihe not düşer.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 209,
+      "code": "#209",
+      "category": "gece",
+      "title": "Erken Kalkanlar Gözlemcisi",
+      "description": "06:00'da 'günaydın' yazanlarla gece ekibi arasında köprü kurar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 210,
+      "code": "#210",
+      "category": "gece",
+      "title": "Gece Atıştırmalık Şefi",
+      "description": "Gece 01:30'da makarna yapma kararını onaylayan mercidir.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 211,
+      "code": "#211",
+      "category": "gece",
+      "title": "Tavan İzleme Şampiyonu",
+      "description": "Uyuyamayınca tavandaki boya dokusunda figürler keşfeder.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 212,
+      "code": "#212",
+      "category": "gece",
+      "title": "Alarm Erteleme Taktisyeni",
+      "description": "07:00, 07:05, 07:08, 07:12 diziliminin mühendisidir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 213,
+      "code": "#213",
+      "category": "gece",
+      "title": "Yastığın Soğuk Tarafı Arayıcısı",
+      "description": "Optimal uyku ısısı için sürekli çevirme tekniği uygular.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 214,
+      "code": "#214",
+      "category": "gece",
+      "title": "Ay Işığı Şairi",
+      "description": "Pencereye bakıp derin iç çektikten sonra tweet atar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 215,
+      "code": "#215",
+      "category": "gece",
+      "title": "Sessiz Klavye Kullanıcı Sözcüsü",
+      "description": "Evdekiler uyanmasın diye tuşlara fısıldayarak basar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 216,
+      "code": "#216",
+      "category": "gece",
+      "title": "Gece Kargosu Bekleyicisi",
+      "description": "Gece 2'de sipariş verip sabah 'nerede kaldı?' der.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 217,
+      "code": "#217",
+      "category": "gece",
+      "title": "Gece Yarısı İtiraf Dinleyicisi",
+      "description": "Açık kalan DM kutusunun en güvenilir dert ortağıdır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 218,
+      "code": "#218",
+      "category": "gece",
+      "title": "Battaniye İstatistikçisi",
+      "description": "Ayak dışarıda mı içeride mi bilimsel dengesini kurar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 219,
+      "code": "#219",
+      "category": "gece",
+      "title": "Gece Mesaisi Playlist DJ'i",
+      "description": "Lo-fi ve akustik arası sakin frekanslar yayınlar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 220,
+      "code": "#220",
+      "category": "gece",
+      "title": "Göz Altı Morluğu Temsilcisi",
+      "description": "Koyu halkaları gururlu bir mesai madalyası olarak taşır.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 221,
+      "code": "#221",
+      "category": "gece",
+      "title": "Rüya Yorumlama Stajyeri",
+      "description": "Sabah anlatılan saçma rüyalara 'hayırdır' diyerek destek olur.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 222,
+      "code": "#222",
+      "category": "gece",
+      "title": "Sabah Ezanı Kapanış Memuru",
+      "description": "O saati gören herkesi kibarca yatağa uğurlar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 223,
+      "code": "#223",
+      "category": "gece",
+      "title": "Biyolojik Saat Tamircisi",
+      "description": "Geceyle gündüzü yer değiştirenleri normale döndürmeyi dener.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 224,
+      "code": "#224",
+      "category": "gece",
+      "title": "Sokak Lambası Nöbet Gözcüsü",
+      "description": "Sarı ışığın altında geçen kedileri canlı raporlar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 225,
+      "code": "#225",
+      "category": "gece",
+      "title": "Gece Telefon Şarjı Kurtarıcısı",
+      "description": "Şarjı %3 kalanlara uzatma kablosu fırlatan kahramandır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 226,
+      "code": "#226",
+      "category": "iletisim",
+      "title": "Basın Sözcüsü",
+      "description": "Kameralar olmasa bile aynaya karşı resmi açıklama okur.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 227,
+      "code": "#227",
+      "category": "iletisim",
+      "title": "Kulisciler Şefi",
+      "description": "Koridorda fısıldaşarak dünya gündemi belirler.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 228,
+      "code": "#228",
+      "category": "iletisim",
+      "title": "Fısıltı Gazetesi Başeditörü",
+      "description": "'Kimseye söyleme ama' diye başlayan haberleri derler.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 229,
+      "code": "#229",
+      "category": "iletisim",
+      "title": "Kriz Masası Başkanı",
+      "description": "Her küçük olayda masaya sert vurup acil durum ilan eder.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 230,
+      "code": "#230",
+      "category": "iletisim",
+      "title": "Linç Önleme Birimi",
+      "description": "Yanlış anlaşılacak kelimeleri yayın öncesi tespit edip yumuşatır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 231,
+      "code": "#231",
+      "category": "iletisim",
+      "title": "Özür Metni Yazarı",
+      "description": "'Yanlış anlaşıldıysak üzgünüz' kalıbını sanatla dokur.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 232,
+      "code": "#232",
+      "category": "iletisim",
+      "title": "Tekzip & Düzeltme Uzmanı",
+      "description": "Dedikodulara 140 maddelik net yalanlama yayınlar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 233,
+      "code": "#233",
+      "category": "iletisim",
+      "title": "Söylenti Doğrulama Memuru",
+      "description": "'Duyduğuma göre' cümlesini kaynak göstererek analiz eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 234,
+      "code": "#234",
+      "category": "iletisim",
+      "title": "Grup Sohbeti Susturucusu",
+      "description": "Bir anda 200 mesaj atan ekibi sakinleştirmeye çalışır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 235,
+      "code": "#235",
+      "category": "iletisim",
+      "title": "Okundu Bilgisi Dedektifi",
+      "description": "Mavi tik olup cevap gelmeyen mesajların süresini tutar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 236,
+      "code": "#236",
+      "category": "iletisim",
+      "title": "Sesli Mesaj Özetleyicisi",
+      "description": "4 dakikalık ses kaydını dinleyip 2 cümlede özet geçer.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 237,
+      "code": "#237",
+      "category": "iletisim",
+      "title": "İmla & Noktalama Polisi",
+      "description": "Ayrı yazılan '-de/-da' gördüğünde alarm zili çalar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 238,
+      "code": "#238",
+      "category": "iletisim",
+      "title": "Emoji Çevirmeni",
+      "description": "Tek başına bırakılan '👍' işaretinin ne anlama geldiğini çözer.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 239,
+      "code": "#239",
+      "category": "iletisim",
+      "title": "Doğru Anı Bekleyen Mesajcı",
+      "description": "Tam sohbet biterken bombayı ortaya bırakıp çıkar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 240,
+      "code": "#240",
+      "category": "iletisim",
+      "title": "Büyük Harf Diplomatı",
+      "description": "Öfkeyi azaltmak için kelimeleri yumuşatıp gülümsetir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 241,
+      "code": "#241",
+      "category": "iletisim",
+      "title": "Slogan Üretim Müdürü",
+      "description": "Dernek için akılda kalıcı kafiyeli marşlar uydurur.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 242,
+      "code": "#242",
+      "category": "iletisim",
+      "title": "Afiş ve Banner Estetikçisi",
+      "description": "Sadece Comic Sans kullanılmadığından emin olur.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 243,
+      "code": "#243",
+      "category": "iletisim",
+      "title": "İyi Dilek ve Bayram Mesajcısı",
+      "description": "Tüm özel günlerde ilk kutlama mesajını atan kişidir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 244,
+      "code": "#244",
+      "category": "iletisim",
+      "title": "Yeni Üye Karşılama Komitesi",
+      "description": "İlk görevi alanlara konfeti ve alkış emojisi yağdırır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 245,
+      "code": "#245",
+      "category": "iletisim",
+      "title": "Kibar Reddetme Uzmanı",
+      "description": "'İleride mutlaka değerlendiririz' diyerek kalp kırmaz.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 246,
+      "code": "#246",
+      "category": "iletisim",
+      "title": "Alıntı & Atasözü Depocusu",
+      "description": "Her tartışmaya tam uyan eski bir Türk atasözü yapıştırır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 247,
+      "code": "#247",
+      "category": "iletisim",
+      "title": "Halkla İlişkiler Müfettişi",
+      "description": "Derneğin dışarıdan nasıl göründüğünü merak edip anket açar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 248,
+      "code": "#248",
+      "category": "iletisim",
+      "title": "Dedikodu Değil Bilgi Savunucusu",
+      "description": "'Sadece genel kültür olsun diye anlattım' mottosunu taşır.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 249,
+      "code": "#249",
+      "category": "iletisim",
+      "title": "Açıklama Yapmama Sözcüsü",
+      "description": "'Bu konuda yorum yok' deyip gizem katar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 250,
+      "code": "#250",
+      "category": "iletisim",
+      "title": "Son Söz Söyleme Şampiyonu",
+      "description": "Sohbette son mesajı bırakmadan uygulamayı kapatmaz.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 251,
+      "code": "#251",
+      "category": "kultur",
+      "title": "Meme (Mizah) Başküratörü",
+      "description": "Komiklik seviyesi düşük şakaları kalite kurulundan geçirir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 252,
+      "code": "#252",
+      "category": "kultur",
+      "title": "Halay Başı",
+      "description": "Elinde kırmızı mendille dernek etkinliklerine yön verir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 253,
+      "code": "#253",
+      "category": "kultur",
+      "title": "Mangal Direktörü",
+      "description": "Yelpaze savurma açısı ve köfte pişirme ısısının efendisidir.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 254,
+      "code": "#254",
+      "category": "kultur",
+      "title": "Halı Saha Kaptanı",
+      "description": "Maçtan 20 dakika önce 'adam eksik' krizini yönetir.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 255,
+      "code": "#255",
+      "category": "kultur",
+      "title": "DJ & Müzik Seçim Sorumlusu",
+      "description": "'Sıradaki şarkı kimden gelsin?' anonsunun sahibidir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 256,
+      "code": "#256",
+      "category": "kultur",
+      "title": "Film Öneri Uzmanı",
+      "description": "2 saat film seçtirip sonunda hiçbirini izletmez.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 257,
+      "code": "#257",
+      "category": "kultur",
+      "title": "Okey Masası İstaka Hakemi",
+      "description": "Taş çalanları ve çift gidenleri şahin gözüyle yakalar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 258,
+      "code": "#258",
+      "category": "kultur",
+      "title": "Tavla Zar Şans Analisti",
+      "description": "Düşeş geldiğinde 'bilek işi' diyenleri not eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 259,
+      "code": "#259",
+      "category": "kultur",
+      "title": "Satranç Vezir Danışmanı",
+      "description": "İlk 4 hamlede veziri kaybedip 'taktik' der.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 260,
+      "code": "#260",
+      "category": "kultur",
+      "title": "Dizi Spoiler Kalkanı",
+      "description": "Bölümü izlemeyenleri koruma altında tutar.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 261,
+      "code": "#261",
+      "category": "kultur",
+      "title": "Piknik Termos ve Kilim Şefi",
+      "description": "En gölgelik ağacı 1 kilometreden tespit eder.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 262,
+      "code": "#262",
+      "category": "kultur",
+      "title": "Fotoğraf Çekim Amiri",
+      "description": "30 kişiyle aynı karede kimsenin gözünün kapanmamasını dener.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 263,
+      "code": "#263",
+      "category": "kultur",
+      "title": "Doğum Günü Pasta Mumcusu",
+      "description": "Çakmağın hep rüzgarda sönmesini dert eden fedakar üyedir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 264,
+      "code": "#264",
+      "category": "kultur",
+      "title": "Şiir Akşamı Sunucusu",
+      "description": "Mikrofonu eline alıp ışıkları hafif kısar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 265,
+      "code": "#265",
+      "category": "kultur",
+      "title": "Karikatür Arşivcisi",
+      "description": "Her olaya birebir uyan klasik bir kare gönderir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 266,
+      "code": "#266",
+      "category": "kultur",
+      "title": "Çekirdek Çitleme Virtüözü",
+      "description": "Sadece sağ elle seri tempo yakalayan ustadır.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 267,
+      "code": "#267",
+      "category": "kultur",
+      "title": "Yolculuk Pencere Kenarı Hakemi",
+      "description": "Kavga çıkmadan kimin cama yaslanacağına karar verir.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 268,
+      "code": "#268",
+      "category": "kultur",
+      "title": "Konser Bilet Nöbetçisi",
+      "description": "Site açıldığı saniye F5'e basarak mucizeler yaratır.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 269,
+      "code": "#269",
+      "category": "kultur",
+      "title": "Kamp Ateşi Gitaristi",
+      "description": "3 akor bilip tüm geceyi duygusala bağlar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 270,
+      "code": "#270",
+      "category": "kultur",
+      "title": "Bilgi Yarışması Sunucusu",
+      "description": "'Emin misiniz? Son kararınız mı?' sorusunu ustaca sorar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 271,
+      "code": "#271",
+      "category": "kultur",
+      "title": "Sinemada Mısır Koruyucusu",
+      "description": "Fragmanlar bitmeden mısırı bitirmemeye çalışır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 272,
+      "code": "#272",
+      "category": "kultur",
+      "title": "Kitap Kulübü Başlatıcısı",
+      "description": "Her ay bir kitap seçer, 3. sayfada herkesle birlikte bırakır.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 273,
+      "code": "#273",
+      "category": "kultur",
+      "title": "Plaket Tasarım Sanatçısı",
+      "description": "En absürt başarılara bile altın yaldızlı tören düzenler.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 274,
+      "code": "#274",
+      "category": "kultur",
+      "title": "Yıl Sonu Ödül Töreni Şefi",
+      "description": "'Yılın En Çok Çay İçeni' ödülünü takdim eder.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 275,
+      "code": "#275",
+      "category": "kultur",
+      "title": "Esprisi Sonradan Anlaşılanlar",
+      "description": "Söylediği şakaya 3 gün sonra gülünmesini bekler.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 276,
+      "code": "#276",
+      "category": "absurt",
+      "title": "Hiçbir Şey Yapmama Müdürü",
+      "description": "Sıfır eforla maksimum makam duruşunu mükemmel sergiler.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 277,
+      "code": "#277",
+      "category": "absurt",
+      "title": "Balkondan İzleyenler Temsilcisi",
+      "description": "Tüm kavgaları ve olayları çekirdek eşliğinde yüksekten takip eder.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 278,
+      "code": "#278",
+      "category": "absurt",
+      "title": "Kendi Kendine Toplantı Yapan",
+      "description": "Gündemi açar, tartışır, oybirliğiyle karar alır.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 279,
+      "code": "#279",
+      "category": "absurt",
+      "title": "Zaman Yolculuğu Koordinatörü",
+      "description": "'Şimdiki aklım olsa...' senaryolarını raporlar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 280,
+      "code": "#280",
+      "category": "absurt",
+      "title": "Paralel Evren Şube Müdürü",
+      "description": "Diğer evrendeki dernekteki pozisyonları karşılaştırır.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 281,
+      "code": "#281",
+      "category": "absurt",
+      "title": "Gölge Kabine Başbakanı",
+      "description": "Var olmayan yönetim kurulunun sessiz muhalefetidir.",
+      "tier": "Protokol",
+      "protected": false
+    },
+    {
+      "id": 282,
+      "code": "#282",
+      "category": "absurt",
+      "title": "Merdiven Altı Fikir Üreticisi",
+      "description": "Gece duşta gelen parlak fikirleri sabah unutur.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 283,
+      "code": "#283",
+      "category": "absurt",
+      "title": "Pazartesi Sendromu Elçisi",
+      "description": "Pazar akşamı saat 19:00'dan itibaren hüzün yayar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 284,
+      "code": "#284",
+      "category": "absurt",
+      "title": "Cuma Sevinci Tetikleyicisi",
+      "description": "Cuma 16:59'da 'hayırlı hafta sonları' mesajını ateşler.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 285,
+      "code": "#285",
+      "category": "absurt",
+      "title": "Kaybolan Çorap Araştırma Şefi",
+      "description": "Çamaşır makinesindeki boyut kapısını incelemekle görevlidir.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 286,
+      "code": "#286",
+      "category": "absurt",
+      "title": "Kargo Bekleme Direktörü",
+      "description": "Pencereden kuryenin sokağa dönüşünü izler.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 287,
+      "code": "#287",
+      "category": "absurt",
+      "title": "Boş Masa Başkanı",
+      "description": "Üzerinde sadece tek bir kalem ve yüksek özgüven bulundurur.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 288,
+      "code": "#288",
+      "category": "absurt",
+      "title": "Yarım Kalan Projeler Müzesi",
+      "description": "Başlanıp bırakılmış 41 fikrin rehberli turunu düzenler.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 289,
+      "code": "#289",
+      "category": "absurt",
+      "title": "İç Ses Tercümanı",
+      "description": "Söylenemeyen cümleleri bakışlardan Türkçeye çevirir.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 290,
+      "code": "#290",
+      "category": "absurt",
+      "title": "Bahane Ar-Ge Uzmanı",
+      "description": "'Trafik vardı'dan daha yaratıcı 90 yeni mazeret geliştirmiştir.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 291,
+      "code": "#291",
+      "category": "absurt",
+      "title": "Tesadüf Mühendisi",
+      "description": "Alakasız iki olay arasında gizemli bağlar keşfeder.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 292,
+      "code": "#292",
+      "category": "absurt",
+      "title": "Uzaklara Dalma Şampiyonu",
+      "description": "Çayını yudumlayıp 14 dakika boyunca cama sabit bakar.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 293,
+      "code": "#293",
+      "category": "absurt",
+      "title": "Plan İptal Sevinci Komiseri",
+      "description": "Yağmur yağınca iptal olan dışarı planına gizlice sevinir.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 294,
+      "code": "#294",
+      "category": "absurt",
+      "title": "Kendi Esprisine İlk Gülen",
+      "description": "Cümlesi bitmeden kahkahaya boğularak ortamı ısıtır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 295,
+      "code": "#295",
+      "category": "absurt",
+      "title": "Hayali Asistan Arayıcısı",
+      "description": "'Bunu not alalım' deyip boş havaya bakar.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 296,
+      "code": "#296",
+      "category": "absurt",
+      "title": "Kaldırım Taşı Sayıcısı",
+      "description": "Çizgilere basmadan yürüyerek şehri kurtarmaya çalışır.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 297,
+      "code": "#297",
+      "category": "absurt",
+      "title": "Asansörde Konuşmayanlar Lideri",
+      "description": "20 saniye boyunca gözlerini kat numaralarından ayırmaz.",
+      "tier": "Operasyon",
+      "protected": false
+    },
+    {
+      "id": 298,
+      "code": "#298",
+      "category": "absurt",
+      "title": "Kısık Ateş Filozofu",
+      "description": "Hayatı aceleye getirmeyip her şeyi ağır ateşte demler.",
+      "tier": "Kıdemli",
+      "protected": false
+    },
+    {
+      "id": 299,
+      "code": "#299",
+      "category": "absurt",
+      "title": "Tarihe Not Düşen Gözlemci",
+      "description": "Yüz yıl sonra arkeologlar bu siteyi bulunca açıklamak içindir.",
+      "tier": "Özel",
+      "protected": false
+    },
+    {
+      "id": 300,
+      "code": "#300",
+      "category": "absurt",
+      "title": "300. Koltuk & Son Umut",
+      "description": "Listenin son kalesi; buraya kadar sabırla inenin efsane ödülü.",
+      "tier": "Protokol",
+      "protected": false
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>kullanıcıadınınyanında#CTRLolanlarderneği — Üyelik ve Görevler</title>
+  <meta name="description" content="Dernek üyelik ve görev platformu. Görevleri inceleyin ve üyelik kaydınızı oluşturun." />
+  <meta property="og:title" content="kullanıcıadınınyanında#CTRLolanlarderneği" />
+  <meta property="og:description" content="Dernek görevlerini inceleyin, üyelik kaydınızı oluşturun ve mazbatanızı indirin." />
+  <meta name="theme-color" content="#12233F" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Üst Duyuru Şeridi -->
+  <div id="announcement-bar" class="announcement-bar" role="status" aria-live="polite">
+    <span class="announcement-badge">DUYURU</span>
+    <span id="announcement-text">Dernek kütüğü yükleniyor…</span>
+  </div>
+
+  <!-- Kalıcı Depolama Uyarısı (Sadece Vercel'de /tmp modundaysa görünür) -->
+  <div id="storage-warning-bar" class="storage-warning hidden" role="alert">
+    <strong>Geçici Depolama Uyarısı:</strong>
+    <span id="storage-warning-text"></span>
+  </div>
+
+  <!-- Üst Başlık ve Kahraman Alanı -->
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">
+          <svg class="mini-seal" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="6 4"/>
+            <circle cx="60" cy="60" r="42" fill="none" stroke="currentColor" stroke-width="2.5"/>
+            <text x="60" y="55" text-anchor="middle" font-size="14" font-weight="800" fill="currentColor" font-family="monospace">#CTRL</text>
+            <text x="60" y="75" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" font-family="sans-serif">2026</text>
+          </svg>
+          <span>DERNEK ÜYELİK VE GÖREV PLATFORMU</span>
+        </div>
+
+        <h1 class="brand-title">
+          <span class="brand-word">kullanıcıadınınyanında</span><button type="button" id="ctrl-keycap" class="keycap" title="Sürpriz için tıkla!">#CTRL</button><span class="brand-word">olanlarderneği</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Dernek bünyesindeki <strong>300 görev ve sorumluluğu</strong> inceleyin. X kullanıcı adınızla başvurun, görevinizi üstlenin ve üyelik mazbatanızı indirin.
+        </p>
+
+        <div class="hero-rules">
+          <span class="rule-chip">1 X hesabı = 1 görev</span>
+          <span class="rule-chip">Seçilen görev kalıcıdır</span>
+          <span class="rule-chip">Başvurular kullanıcı adıyla alınır</span>
+        </div>
+
+        <div class="hero-actions">
+          <button type="button" id="btn-random-role" class="btn btn-primary">
+            <span aria-hidden="true">🎲</span> Bana Rastgele Görev Seç
+          </button>
+          <button type="button" id="btn-open-charter" class="btn btn-ghost">
+            <span aria-hidden="true">📜</span> Dernek Tüzüğü
+          </button>
+          <button type="button" id="btn-scroll-roles" class="btn btn-outline">
+            Görevlere İnin ↓
+          </button>
+        </div>
+      </div>
+
+      <!-- Başkanlık Makamı Kartı (#001) -->
+      <aside class="president-card" id="president-card" aria-label="Dernek Başkanı">
+        <div class="president-ribbon">★ #001 · YÜKSEK MAKAM</div>
+        <div class="president-seal-bg" aria-hidden="true">MÜHÜRLÜ</div>
+        <div class="president-avatar-wrap">
+          <img id="president-avatar" class="president-avatar" src="https://unavatar.io/x/enesberrke?fallback=false" alt="@enesberrke profil fotoğrafı" referrerpolicy="no-referrer" />
+        </div>
+        <p class="president-role" id="president-role-title">Dernek Başkanı</p>
+        <a id="president-handle" class="president-handle" href="https://x.com/enesberrke" target="_blank" rel="noopener noreferrer">@enesberrke</a>
+        <p class="president-desc">
+          Dernek çalışmalarını ve yönetim süreçlerini koordine eder.
+        </p>
+        <button type="button" id="btn-president-badge" class="btn btn-sm btn-gold">
+          Başkanlık Mazbatasını Gör
+        </button>
+      </aside>
+    </div>
+  </header>
+
+  <!-- Canlı Sayaç ve Son Katılanlar -->
+  <section class="stats-strip" aria-label="Dernek istatistikleri">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-num" id="stat-total">300</span>
+          <span class="stat-label">Toplam Kadro</span>
+        </div>
+        <div class="stat-box stat-claimed">
+          <span class="stat-num" id="stat-claimed">1</span>
+          <span class="stat-label">Dolu Koltuk</span>
+        </div>
+        <div class="stat-box stat-open">
+          <span class="stat-num" id="stat-available">299</span>
+          <span class="stat-label">Boş Görev</span>
+        </div>
+        <div class="stat-progress-box">
+          <div class="progress-head">
+            <span>Doluluk Oranı</span>
+            <strong id="stat-percent">%0.3</strong>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-wrap">
+            <div class="progress-fill" id="progress-fill" style="width: 1%;"></div>
+          </div>
+          <p class="progress-foot" id="last-updated-text">Son güncelleme kontrol ediliyor…</p>
+        </div>
+      </div>
+
+      <div class="ticker-wrap" aria-label="Son görev alanlar">
+        <span class="ticker-label">SON KATILANLAR</span>
+        <div class="ticker-list" id="recent-ticker"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ana İçerik: Arama, Filtreler ve 300 Görev Gridi -->
+  <main class="container main-section" id="roles-section">
+    <div class="toolbar">
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Görev, numara (#042) veya @kullanıcıadı ara… (Ctrl+Shift+K)"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="status-filters" role="group" aria-label="Durum filtresi">
+        <button type="button" class="seg-btn active" data-status="all">Tümü</button>
+        <button type="button" class="seg-btn" data-status="open">Boşta</button>
+        <button type="button" class="seg-btn" data-status="claimed">Alındı</button>
+      </div>
+
+      <button type="button" id="btn-refresh" class="btn btn-outline btn-refresh" title="Listeyi yenile">
+        ↻ Yenile
+      </button>
+    </div>
+
+    <div class="category-pills" id="category-pills" role="tablist" aria-label="Görev kategorileri"></div>
+
+    <div class="results-meta">
+      <span id="results-count">Görevler yükleniyor…</span>
+      <span id="cooldown-hint" class="cooldown-hint"></span>
+    </div>
+
+    <div id="roles-grid" class="roles-grid" aria-live="polite"></div>
+
+    <div id="empty-state" class="empty-state hidden">
+      <p class="empty-emoji" aria-hidden="true">🕵️</p>
+      <h3>Aramana uyan görev bulunamadı</h3>
+      <p>Filtreleri sıfırlayıp tüm 300 kadroya tekrar göz atabilirsin.</p>
+      <button type="button" id="btn-reset-filters" class="btn btn-primary">Filtreleri Temizle</button>
+    </div>
+  </main>
+
+  <!-- Alt Bilgi -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">kullanıcıadınınyanında#CTRLolanlarderneği</p>
+        <p class="footer-disclaimer">
+          Üyelik ve görev kayıtları bu platform üzerinden yürütülür.
+          Kurucu Başkan: <a href="https://x.com/enesberrke" target="_blank" rel="noopener noreferrer">@enesberrke</a>
+        </p>
+      </div>
+      <div class="footer-links">
+        <button type="button" id="btn-footer-charter" class="link-btn">Tüzük</button>
+        <span aria-hidden="true">·</span>
+        <button type="button" id="btn-open-admin" class="link-btn">Yönetici Girişi</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: Görev Alma -->
+  <div id="claim-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="claim-modal-title">
+    <div class="modal-backdrop" data-close="claim-modal"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close="claim-modal" aria-label="Kapat">×</button>
+      <div class="modal-kicker" id="claim-role-meta">#000 · KATEGORİ</div>
+      <h2 id="claim-modal-title" class="modal-title">Görev Adı</h2>
+      <p id="claim-role-desc" class="modal-desc"></p>
+
+      <form id="claim-form" novalidate>
+        <label class="field-label" for="claim-username-input">X (Twitter) Kullanıcı Adın</label>
+        <div class="claim-input-row">
+          <div class="live-avatar-preview" title="Profil fotoğrafı önizleme">
+            <img id="claim-avatar-preview" src="" alt="Önizleme" referrerpolicy="no-referrer" />
+          </div>
+          <div class="username-field">
+            <span class="at-prefix">@</span>
+            <input
+              type="text"
+              id="claim-username-input"
+              placeholder="ornek_kullanici"
+              maxlength="16"
+              autocomplete="off"
+              spellcheck="false"
+              required
+            />
+          </div>
+        </div>
+        <p class="field-help">Başında @ olsa da olmasa da otomatik düzeltilir. Harf, rakam ve alt çizgi (_) geçerlidir.</p>
+
+        <div class="permanent-warning">
+          <strong>Dikkat:</strong> Her X hesabı sadece <strong>1 görev</strong> alabilir ve alınan görevler <strong>kalıcıdır</strong> (sonradan bırakılamaz veya değiştirilemez).
+        </div>
+
+        <div id="claim-error" class="form-alert error hidden" role="alert"></div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" data-close="claim-modal">Vazgeç</button>
+          <button type="submit" id="btn-submit-claim" class="btn btn-primary">
+            Görevi Kalıcı Olarak Mühürle
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: Resmi Görev Mazbatası (PNG) -->
+  <div id="badge-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="badge-modal-title">
+    <div class="modal-backdrop" data-close="badge-modal"></div>
+    <div class="modal-dialog modal-wide">
+      <button type="button" class="modal-close" data-close="badge-modal" aria-label="Kapat">×</button>
+      <div class="modal-kicker">GÖREV VE ÜYELİK BELGESİ</div>
+      <h2 id="badge-modal-title" class="modal-title">Görev Mazbatası</h2>
+
+      <div class="badge-canvas-wrap">
+        <canvas id="mazbata-canvas" width="1200" height="675"></canvas>
+      </div>
+
+      <div class="modal-actions modal-actions-spread">
+        <div class="btn-group">
+          <button type="button" id="btn-download-badge" class="btn btn-primary">⬇ Mazbatayı İndir (PNG)</button>
+          <button type="button" id="btn-copy-link" class="btn btn-outline">🔗 Linki Kopyala</button>
+        </div>
+        <a id="btn-share-x" class="btn btn-x" href="#" target="_blank" rel="noopener noreferrer">
+          𝕏 X'te Paylaş
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Dernek Tüzüğü -->
+  <div id="charter-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="charter-modal-title">
+    <div class="modal-backdrop" data-close="charter-modal"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close="charter-modal" aria-label="Kapat">×</button>
+      <div class="modal-kicker">KURULUŞ BELGESİ · 2026</div>
+      <h2 id="charter-modal-title" class="modal-title">Dernek Tüzüğü</h2>
+      <ol class="charter-list">
+        <li><strong>Madde 1:</strong> Derneğin adı <em>kullanıcıadınınyanında#CTRLolanlarderneği</em> olup merkezi tüm klavyelerin sol alt köşesidir.</li>
+        <li><strong>Madde 2:</strong> #001 Dernek Başkanı koltuğu ebediyen <strong>@enesberrke</strong> adına mühürlenmiştir.</li>
+        <li><strong>Madde 3:</strong> Her X kullanıcı adı yalnızca <strong>bir (1) adet</strong> görev alabilir. Açgözlülük yasaktır.</li>
+        <li><strong>Madde 4:</strong> Alınan görev <strong>kalıcıdır</strong>; pişmanlık durumunda yalnızca Ctrl+Z hayal edilir, sistem geri almaz.</li>
+        <li><strong>Madde 5:</strong> Başvuru sahibinin kullanıcı adının doğruluğundan kendisi sorumludur. Yönetim, uygun olmayan kayıtları değerlendirme ve kaldırma hakkını saklı tutar.</li>
+        <li><strong>Madde 6:</strong> Aynı cihazdan peş peşe onlarca koltuk kapmayı önlemek için geçici bekleme süresi uygulanır.</li>
+        <li><strong>Madde 7:</strong> Çay ocakta tazeyse sorgulanmaz; şekersiz içenlere sessizce saygı duyulur.</li>
+        <li><strong>Madde 8:</strong> Üyelik ve görev kayıtları dernek yönetiminin belirlediği usul ve esaslara tabidir.</li>
+      </ol>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" data-close="charter-modal">Okudum, Anladım</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Admin Paneli -->
+  <div id="admin-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+    <div class="modal-backdrop" data-close="admin-modal"></div>
+    <div class="modal-dialog modal-xl">
+      <button type="button" class="modal-close" data-close="admin-modal" aria-label="Kapat">×</button>
+      <div class="modal-kicker">YÖNETİM KURULU · GİZLİ ALAN</div>
+      <div class="admin-head-row">
+        <h2 id="admin-modal-title" class="modal-title">Admin Paneli</h2>
+        <button type="button" id="btn-admin-logout" class="btn btn-sm btn-outline hidden">Çıkış Yap</button>
+      </div>
+
+      <!-- Giriş Görünümü -->
+      <div id="admin-login-view">
+        <p class="modal-desc">Troll, küfürlü veya hatalı kayıtları silmek, manuel görev atamak, ayarları değiştirmek ve JSON yedeği almak için yönetici şifresini gir.</p>
+        <form id="admin-login-form">
+          <label class="field-label" for="admin-password-input">Yönetici Şifresi</label>
+          <input type="password" id="admin-password-input" class="text-input" placeholder="Şifreyi yaz…" required />
+          <div id="admin-login-error" class="form-alert error hidden" role="alert"></div>
+          <div class="modal-actions">
+            <button type="button" class="btn btn-outline" data-close="admin-modal">Kapat</button>
+            <button type="submit" class="btn btn-primary">Giriş Yap</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Panel İçeriği -->
+      <div id="admin-panel-view" class="hidden">
+        <div id="admin-storage-box" class="admin-storage-box"></div>
+        <div id="admin-feedback" class="form-alert hidden" role="status"></div>
+
+        <div class="admin-tabs" role="tablist">
+          <button type="button" class="admin-tab active" data-admin-tab="claims">Koltuklar (<span id="admin-claim-count">0</span>)</button>
+          <button type="button" class="admin-tab" data-admin-tab="settings">Ayarlar & Koruma</button>
+          <button type="button" class="admin-tab" data-admin-tab="backup">JSON Yedek</button>
+        </div>
+
+        <!-- Sekme 1: Koltuklar -->
+        <div class="admin-tab-pane active" id="admin-pane-claims">
+          <form id="admin-assign-form" class="admin-assign-box">
+            <div class="assign-grid">
+              <select id="admin-assign-role" class="text-input" aria-label="Görev seç"></select>
+              <input type="text" id="admin-assign-username" class="text-input" placeholder="@kullaniciadi" required />
+              <label class="checkbox-inline">
+                <input type="checkbox" id="admin-assign-replace" /> Üzerine yaz
+              </label>
+              <button type="submit" class="btn btn-primary btn-sm">Manuel Ata</button>
+            </div>
+          </form>
+
+          <input type="search" id="admin-search-claims" class="text-input admin-search" placeholder="Alınan görevlerde ara (#no, görev veya @kullanıcıadı)…" />
+
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Koltuk</th>
+                  <th>Görev</th>
+                  <th>X Hesabı</th>
+                  <th>Kaynak</th>
+                  <th>Tarih</th>
+                  <th>İşlem</th>
+                </tr>
+              </thead>
+              <tbody id="admin-claims-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Sekme 2: Ayarlar -->
+        <div class="admin-tab-pane hidden" id="admin-pane-settings">
+          <form id="admin-settings-form" class="admin-settings-form">
+            <div class="settings-grid">
+              <div>
+                <label class="field-label" for="set-cooldown">Cihaz Bekleme Süresi (saniye)</label>
+                <input type="number" id="set-cooldown" class="text-input" min="0" max="604800" />
+                <p class="field-help">0 = kapalı. Varsayılan 300 (5 dakika).</p>
+              </div>
+              <div>
+                <label class="field-label" for="set-ip-cooldown">Aynı Ağ / IP Bekleme (saniye)</label>
+                <input type="number" id="set-ip-cooldown" class="text-input" min="0" max="86400" />
+                <p class="field-help">Ortak Wi-Fi dostu varsayılan: 60 sn.</p>
+              </div>
+              <div>
+                <label class="field-label" for="set-max-device">Cihaz Başına Maks. Görev</label>
+                <input type="number" id="set-max-device" class="text-input" min="0" max="20" />
+                <p class="field-help">0 = limitsiz (sadece bekleme süresi). 1 = kesin cihaz kilidi.</p>
+              </div>
+            </div>
+
+            <label class="field-label" for="set-announcement">Üst Duyuru Metni</label>
+            <input type="text" id="set-announcement" class="text-input" maxlength="280" />
+
+            <label class="checkbox-block">
+              <input type="checkbox" id="set-paused" />
+              <span>Yeni görev alımlarını geçici olarak durdur</span>
+            </label>
+
+            <div class="modal-actions modal-actions-spread">
+              <button type="button" id="btn-clear-locks" class="btn btn-outline btn-sm">Cihaz/IP Kilitlerini Sıfırla</button>
+              <button type="submit" class="btn btn-primary">Ayarları Kaydet</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Sekme 3: JSON Yedek -->
+        <div class="admin-tab-pane hidden" id="admin-pane-backup">
+          <div class="backup-cards">
+            <div class="backup-card">
+              <h3>JSON Yedeği İndir</h3>
+              <p>Tüm görev kayıtlarını, ayarları ve kilitleri <code>ctrl-dernegi-db.json</code> olarak indir.</p>
+              <a href="/api/admin?action=export" class="btn btn-primary btn-sm">⬇ db.json İndir</a>
+            </div>
+            <div class="backup-card">
+              <h3>JSON Yedeği Geri Yükle</h3>
+              <p>Önceden indirdiğin <code>db.json</code> dosyasını yükleyerek mevcut verilerin üzerine yaz.</p>
+              <input type="file" id="admin-import-file" accept="application/json,.json" class="file-input" />
+            </div>
+          </div>
+          <p class="field-help" id="admin-lock-stats"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Bildirimi -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
+
+
